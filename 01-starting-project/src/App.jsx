@@ -19,6 +19,13 @@ function App() {
             };
         }); 
       }
+
+    return (
+        <div>
+            <Header />
+            <UserInput userInput={userInput} onChange={handleChange} />
+        </div>
+    );
 }
 
 export default App;
