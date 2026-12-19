@@ -25,14 +25,30 @@ function App() {
         initialInvestment: initialInvestment,
         annualInvestment: annualInvestment,
         expectedReturn: expectedReturn,
-        duration: duration,
+        duration: duration
       };
 
     return (
-        <div>
-            <Header />
-            <UserInput userInput={userInput} onChange={handleChange} />
-        </div>
+        <section id="user-input">
+            <div className="input-container">
+                <p>
+                  <label>Initial Investment</label>
+                  <input type="number" value={initialInvestment} onChange={(e) => handleChange('initialInvestment', e.target.value)} />
+                </p>
+                <p>
+                  <label>Annual Investment</label>
+                  <input type="number" value={annualInvestment} onChange={(e) => handleChange('annualInvestment', e.target.value)} />
+                </p>
+                <p>
+                  <label>Expected Return </label>
+                  <input type="number" value={expectedReturn} onChange={(e) => handleChange('expectedReturn', e.target.value)} />
+                </p>
+                <p>
+                  <label>Duration</label>
+                  <input type="number" value={duration} onChange={(e) => handleChange('duration', e.target.value)} />
+                </p>
+            </div>
+        </section>
     );
 }
 
